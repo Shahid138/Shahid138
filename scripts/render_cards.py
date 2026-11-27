@@ -496,7 +496,7 @@ def card_activity(t):
 def main():
     cards = {
         "hero": card_hero, "stack": card_stack, "journey": card_timeline,
-        "swiftkeys": card_swiftkeys, "curency": card_curency, "activity": card_activity,
+        "activity": card_activity,
     }
     for name, th in THEMES.items():
         out = ROOT / "cards" / name

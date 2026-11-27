@@ -8,9 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/journey.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/light/journey.svg"><img alt="Journey: BCA at MDU (2021–2024), Frontend Developer at PandaMatch (May–Sep 2025), Frontend Developer at Sqaby Technologies (Feb–Sep 2026)" src="./cards/dark/journey.svg" width="100%"></picture>
 
-<a href="https://swiftkeys-black.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/swiftkeys.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/light/swiftkeys.svg"><img alt="SwiftKeys — React typing speed tester" src="./cards/dark/swiftkeys.svg" width="49.5%"></picture></a> <a href="https://curency-two.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/curency.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/light/curency.svg"><img alt="Curency — currency converter, 160+ currencies" src="./cards/dark/curency.svg" width="49.5%"></picture></a>
 
-<sub><b>SwiftKeys</b> · <a href="https://swiftkeys-black.vercel.app/">live</a> · <a href="https://github.com/Shahid138/SwiftKeysFrontEnd">code</a> &nbsp;&nbsp;|&nbsp;&nbsp; <b>Curency</b> · <a href="https://curency-two.vercel.app/">live</a> · <a href="https://github.com/Shahid138/curency">code</a></sub>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/activity.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/light/activity.svg"><img alt="GitHub contributions over the last 12 months" src="./cards/dark/activity.svg" width="100%"></picture>
 
